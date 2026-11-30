@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dylan Meziane — Portfolio</title>
+<meta name="description" content="Portfolio de Dylan Meziane, étudiant en BUT Réseaux & Télécommunications à l’IUT de Béziers, orienté cybersécurité.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main"><span data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</span></a>
+
+<header class="top">
+  <a class="logo" href="#accueil" aria-label="Dylan Meziane">DM</a>
+  <nav aria-label="Navigation">
+    <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+    <a href="#parcours" data-fr="Parcours" data-en="Path">Parcours</a>
+    <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
+    <a href="#projets" data-fr="Projets" data-en="Projects">Projets</a>
+    <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="main">
+<section id="accueil" class="hero">
+  <div class="hero-text">
+    <p class="role" data-fr="Étudiant en BUT Réseaux & Télécommunications, 1re année" data-en="First-year Networks & Telecommunications student (BUT R&T)">Étudiant en BUT Réseaux & Télécommunications, 1re année</p>
+    <h1>Dylan Meziane</h1>
+    <p class="lead" data-fr="Je découvre les réseaux avec un objectif : la cybersécurité, en alternance." data-en="I’m learning how networks work, aiming for cybersecurity through a work-study programme.">Je découvre les réseaux avec un objectif : la cybersécurité, en alternance.</p>
+    <div class="cta">
+      <a class="btn" href="#contact" data-fr="Me contacter" data-en="Get in touch">Me contacter</a>
+      <a class="btn ghost" href="#projets" data-fr="Voir mes projets" data-en="See my projects">Voir mes projets</a>
+    </div>
+  </div>
+  <figure class="topo" aria-label="Schéma réseau : Dylan est le nœud central relié à ses trois axes">
+    <svg viewBox="0 0 360 320" role="img" aria-labelledby="topo-t">
+      <title id="topo-t">Réseau / Network</title>
+      <g class="links" stroke-width="2" fill="none">
+        <path d="M180 160 L60 60"/><path d="M180 160 L300 60"/><path d="M180 160 L60 260"/><path d="M180 160 L300 260"/>
+      </g>
+      <g class="nodes">
+        <circle cx="60" cy="60" r="9"/><circle cx="300" cy="60" r="9"/><circle cx="60" cy="260" r="9"/><circle cx="300" cy="260" r="9"/>
+      </g>
+      <clipPath id="clip"><circle cx="180" cy="160" r="52"/></clipPath>
+      <circle class="me" cx="180" cy="160" r="58"/>
+      <image href="photo.jpg" x="124" y="100" width="112" height="112" clip-path="url(#clip)" preserveAspectRatio="xMidYMid slice"/>
+      <g class="tags" font-size="14">
+        <text x="76" y="52"><tspan data-fr="Réseaux" data-en="Networks">Réseaux</tspan></text>
+        <text x="228" y="52"><tspan data-fr="Cybersécurité" data-en="Cybersecurity">Cybersécurité</tspan></text>
+        <text x="76" y="276"><tspan data-fr="Systèmes" data-en="Systems">Systèmes</tspan></text>
+        <text x="236" y="284"><tspan>Linux</tspan></text>
+      </g>
+    </svg>
+  </figure>
+</section>
+
+<section id="apropos" class="split">
+  <h2 data-fr="À propos" data-en="About me">À propos</h2>
+  <div class="body">
+    <p data-fr="J’ai passé un bac STI2D, spécialité SIN, avec la mention assez bien. Aujourd’hui, je suis en première année de BUT Réseaux & Télécommunications à l’IUT de Béziers." data-en="I earned a STI2D baccalaureate (SIN specialty) with honours. I’m now in my first year of the BUT Networks & Telecommunications degree at IUT de Béziers.">J’ai passé un bac STI2D, spécialité SIN, avec la mention assez bien. Aujourd’hui, je suis en première année de BUT Réseaux & Télécommunications à l’IUT de Béziers.</p>
+    <p data-fr="Je suis curieux : je veux comprendre comment les réseaux fonctionnent, puis comment on les protège. Mon objectif est de me spécialiser en cybersécurité et de suivre ma formation en alternance." data-en="I’m curious: I want to understand how networks work, then how to protect them. My goal is to specialise in cybersecurity and complete my studies as a work-study student.">Je suis curieux : je veux comprendre comment les réseaux fonctionnent, puis comment on les protège. Mon objectif est de me spécialiser en cybersécurité et de suivre ma formation en alternance.</p>
+    <ul class="values">
+      <li data-fr="Curieux" data-en="Curious">Curieux</li>
+      <li data-fr="Sérieux" data-en="Dependable">Sérieux</li>
+      <li data-fr="Rigoureux" data-en="Rigorous">Rigoureux</li>
+    </ul>
+  </div>
+</section>
+
+<section id="parcours" class="split">
+  <h2 data-fr="Parcours" data-en="Path">Parcours</h2>
+  <ol class="timeline">
+    <li>
+      <h3>BUT Réseaux & Télécommunications</h3>
+      <p class="meta">IUT de Béziers · <span data-fr="2026 à aujourd’hui" data-en="2026 to present">2026 à aujourd’hui</span></p>
+      <p data-fr="Première année : réseaux, systèmes, programmation et bases des télécommunications." data-en="First year: networks, systems, programming and telecom fundamentals.">Première année : réseaux, systèmes, programmation et bases des télécommunications.</p>
+    </li>
+    <li>
+      <h3 data-fr="Baccalauréat STI2D, spécialité SIN" data-en="STI2D Baccalaureate, SIN specialty">Baccalauréat STI2D, spécialité SIN</h3>
+      <p class="meta" data-fr="Mention assez bien" data-en="With honours">Mention assez bien</p>
+      <p data-fr="Systèmes d’information et numérique : première approche de l’informatique et de l’électronique." data-en="Information and digital systems: a first look at computing and electronics.">Systèmes d’information et numérique : première approche de l’informatique et de l’électronique.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="competences" class="split">
+  <h2 data-fr="Compétences" data-en="Skills">Compétences</h2>
+  <div class="body">
+    <p class="note" data-fr="Tout est en cours d’apprentissage. J’indique mon niveau honnêtement." data-en="Everything is still being learned. I state my level honestly.">Tout est en cours d’apprentissage. J’indique mon niveau honnêtement.</p>
+    <div class="grid">
+      <article><h3 data-fr="Réseaux" data-en="Networks">Réseaux</h3><p data-fr="Adressage, protocoles, fonctionnement d’une infrastructure." data-en="Addressing, protocols, how an infrastructure works.">Adressage, protocoles, fonctionnement d’une infrastructure.</p><span class="lvl" data-fr="En apprentissage" data-en="Learning">En apprentissage</span></article>
+      <article><h3 data-fr="Systèmes" data-en="Systems">Systèmes</h3><p data-fr="Linux, terminal et commandes essentielles." data-en="Linux, terminal and essential commands.">Linux, terminal et commandes essentielles.</p><span class="lvl" data-fr="En apprentissage" data-en="Learning">En apprentissage</span></article>
+      <article><h3 data-fr="Programmation" data-en="Programming">Programmation</h3><p data-fr="Logique de programmation et premiers scripts." data-en="Programming logic and first scripts.">Logique de programmation et premiers scripts.</p><span class="lvl" data-fr="En apprentissage" data-en="Learning">En apprentissage</span></article>
+      <article><h3 data-fr="Cybersécurité" data-en="Cybersecurity">Cybersécurité</h3><p data-fr="Le domaine que je veux approfondir après mes bases réseaux." data-en="The field I want to dig into after my networking basics.">Le domaine que je veux approfondir après mes bases réseaux.</p><span class="lvl goal" data-fr="Objectif" data-en="Goal">Objectif</span></article>
+    </div>
+    <h3 class="sub" data-fr="Langues et certifications" data-en="Languages and certifications">Langues et certifications</h3>
+    <ul class="plain">
+      <li><strong data-fr="Anglais" data-en="English">Anglais</strong> : B1</li>
+      <li><strong data-fr="Espagnol" data-en="Spanish">Espagnol</strong> <span data-fr=": niveau scolaire" data-en=": school level">: niveau scolaire</span></li>
+      <li><strong>Pix</strong> <span data-fr=": certification de compétences numériques" data-en=": digital skills certification">: certification de compétences numériques</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projets" class="split">
+  <h2 data-fr="Projets" data-en="Projects">Projets</h2>
+  <div class="body">
+    <div class="empty">
+      <p data-fr="Mes premiers projets de BUT arrivent. Chacun sera publié avec une preuve que j’ai le droit de montrer." data-en="My first BUT projects are on their way. Each one will be published with proof I’m allowed to show.">Mes premiers projets de BUT arrivent. Chacun sera publié avec une preuve que j’ai le droit de montrer.</p>
+      <p class="meta" data-fr="Chaque fiche suivra ce format :" data-en="Each entry will follow this format:">Chaque fiche suivra ce format :</p>
+      <ol class="format">
+        <li data-fr="Objectif" data-en="Goal">Objectif</li>
+        <li data-fr="Mon rôle" data-en="My role">Mon rôle</li>
+        <li data-fr="Outils" data-en="Tools">Outils</li>
+        <li data-fr="Preuve" data-en="Evidence">Preuve</li>
+        <li data-fr="Recul" data-en="Reflection">Recul</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="split">
+  <h2>Contact</h2>
+  <div class="body">
+    <p data-fr="Pour parler de cybersécurité, d’alternance ou de mon parcours, écrivez-moi." data-en="To talk about cybersecurity, work-study or my path, send me a message.">Pour parler de cybersécurité, d’alternance ou de mon parcours, écrivez-moi.</p>
+    <ul class="contacts">
+      <li><a href="mailto:dylanmeziane1@gmail.com">dylanmeziane1@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/dylan-meziane-bb7a82303" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr" data-fr="(nouvel onglet)" data-en="(new tab)">(nouvel onglet)</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Dylan Meziane · IUT de Béziers</p>
+  <a href="#accueil" data-fr="Retour en haut" data-en="Back to top">Retour en haut</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
